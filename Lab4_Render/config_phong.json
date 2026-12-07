@@ -1,0 +1,56 @@
+{
+  "input": {
+    "file_name": "DepthMap_3.dat",
+    "pixel_step": 1.0,
+    "depth_scale": 1.0
+  },
+  "output": {
+    "file_name": "model_4.obj",
+    "format": "obj",
+    "image_file": "render_phong.bmp",
+    "image_width": 800,
+    "image_height": 600
+  },
+  "reflection_model": {
+    "type": "phong",
+    "albedo": [
+      0.75,
+      0.6,
+      0.45
+    ],
+    "shininess": 24.0,
+    "specular": 0.35
+  },
+  "light": {
+    "direction": [
+      0.75,
+      0.35,
+      0.55
+    ],
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "intensity": 1.0,
+    "ambient": 0.15
+  },
+  "camera": {
+    "position": [
+      34.0,
+      10.0,
+      430.0
+    ],
+    "target": [
+      34.0,
+      34.0,
+      298.0
+    ],
+    "up": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "fov_y_degrees": 40.0
+  }
+}
